@@ -4,6 +4,7 @@ build/
 .idea/
 out/
 *.iml
-
+bin/
+local.properties
 # Solusi hands-on (jawaban) — tidak ikut di-commit, mahasiswa hanya dapat soal latihan
 
